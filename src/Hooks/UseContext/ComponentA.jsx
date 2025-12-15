@@ -1,16 +1,16 @@
+import React, { useState } from 'react'
+import { userContext } from './userContext'
+import ComponentB from '../../Hooks/UseContext/ComponentB'
 
-//EXAMPLEM OF USEMEMO
 
-// import React, { useMemo } from 'react'
-
-// const ComponentA = ({value}) => {
-//   const square=useMemo(()=>value*value,[value])
-//   return (
-//     <div>
-//       <h1>{square}</h1>
+export default function ComponentA() {
+  const [count,setCount]=useState(0)
+  return (
+    <div>
+      <userContext.Provider value={{count,setCount}}>
+        <ComponentB/>
+      </userContext.Provider>
       
-//     </div>
-//   )
-// }
-
-// export default ComponentA
+    </div>
+  )
+}
