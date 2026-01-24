@@ -1,8 +1,8 @@
 import React, { lazy, Suspense, useState } from 'react'
 import ChildA from './ChildA'
 import ChildB from './ChildB'
-const LazyOne=lazy(()=>import('./ChildA'))
-const LazyTwo=lazy(()=>import('./ChildB'))
+const LazyOne=React.lazy(()=>import('./ChildA'))
+const LazyTwo=React.lazy(()=>import('./ChildB'))
 
 export default function ParentComp() {
     const [comp,setComp]=useState('ChildA')
@@ -19,10 +19,11 @@ export default function ParentComp() {
         }
         {
             comp==='ChildB' &&
-            <Suspense fallback={<p>LOADING</p>}>
+            <Suspense fallback={<p>loading..</p>}>
                  <LazyTwo/>
             </Suspense>
            
+
         }
         <button onClick={()=>setComp((c)=>c==='ChildA'?'ChildB':'ChildA')}>ok</button>
       

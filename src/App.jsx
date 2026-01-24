@@ -1459,17 +1459,100 @@
 // }
 
 
+// import React from 'react'
+// import ComponentA from './Hooks/UseContext/ComponentA'
+// import ChangeTheme from './Hooks/UseContext/ChangeTheme'
+// import Calculator from './Hooks/UseContext/Calculator'
+// import ParentComp from './LazyLoading/ParentComp'
+// import Square from './Hooks/UseMemo/Square'
+
+// export default function App() {
+//   return (
+//     <div>
+//      {/* <ChangeTheme/> */}
+//      {/* <ParentComp/> */}
+//      <Square/>
+//     </div>
+//   )
+// }
+
+
+
+// import React, { useMemo, useState } from 'react'
+
+// export default function App() {
+//   const [count,setCount]=useState(0)
+//   const [number,setNumber]=useState(10)
+//   const isEven=useMemo(()=>{
+//     console.log('checking even or odd');
+//     return number%2===0
+//   },[number])
+//   return (
+//     <div>
+//       <button onClick={()=>setCount(c=>c+1)}>counter:{count}</button>
+//       <button onClick={()=>setNumber(n=>n+1)}>chnage Number</button>
+//       <h2>{number} is {isEven?'even':'odd'}</h2>
+      
+//     </div>
+//   )
+// }
+
+
+
+// import React from 'react'
+
+// import UseReducer from './Hooks/UseReducer/UseReducer'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <UseReducer/>
+//     </div>
+//   )
+// }
+/////////////////////////////////////////////////////////////////
+// import React from 'react'
+// import ChangeTheme from './Hooks/UseContext/ChangeTheme/ChangeTheme'
+// import ChildTheme from './Hooks/UseContext/ChangeTheme/ChildTheme'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ChangeTheme>
+//         <ChildTheme/>
+//       </ChangeTheme>
+//     </div>
+//   )
+// }
+//////////////////////////////////////////////////////////////////////////////////////////
+// import React from 'react'
+
+
+// import ThemeProvider from './ThemeContext/ThemeConetxt'
+// import Theme from './ThemeContext/Theme'
+
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ThemeProvider>
+//         <Theme/>
+//       </ThemeProvider>
+//     </div>
+//   )
+// }
+
+/////////////////////////////////////////////////
+
 import React from 'react'
-import ComponentA from './Hooks/UseContext/ComponentA'
-import ChangeTheme from './Hooks/UseContext/ChangeTheme'
-import Calculator from './Hooks/UseContext/Calculator'
-import ParentComp from './LazyLoading/ParentComp'
+import Toggle from './Hooks/CustomHook/Toggle/Toggle'
+
 
 export default function App() {
   return (
     <div>
-     {/* <ChangeTheme/> */}
-     <ParentComp/>
+      <Toggle/>
+      
     </div>
   )
 }

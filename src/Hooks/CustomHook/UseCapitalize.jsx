@@ -28,6 +28,20 @@
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
+// import React, { useCallback } from 'react'
+
+// const UseCapitalize = () => {
+
+//     const toCapital=useCallback((str)=>{
+//         return str.toUpperCase()
+//     },[])
+//   return (
+//     {toCapital}
+//   )
+// }
+
+// export default UseCapitalize
+
 
 
 
