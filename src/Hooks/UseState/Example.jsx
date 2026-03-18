@@ -14,21 +14,19 @@
 //   )
 // }
 
-import React from 'react'
+// import React from 'react'
 
-export default function Example({isChecked}) {
-  function handleMessage(){
-    sendingData('hey this is me ')
-  }
-  return (
-    <div>
-      <h4>Child  component</h4>
-      <input type='checkbox' checked={isChecked} />
-      
-      
-    </div>
-  )
-}
+// export default function Example({isChecked}) {
+//   function handleMessage(){
+//     sendingData('hey this is me ')
+//   }
+//   return (
+//     <div>
+//       <h4>Child  component</h4>
+//       <input type='checkbox' checked={isChecked} /> 
+//     </div>
+//   )
+// }
 
 
 
@@ -319,6 +317,40 @@ export default function Example({isChecked}) {
 
 
 
+/////////////////////////////////////////////////////////////////////////////////
+
+// import React, { useState } from 'react'
+
+// export default function Example() {
+//     const [isActive,setIsActive]=useState('')
+//     function handleSetActive(){
+//         setIsActive(!isActive)
+//     }
+//   return (
+//     <div>
+//         <h1>{isActive}</h1>
+//         <input type="checkbox" checked={isActive} onChange={setIsActive} />
+//         <button onClick={handleSetActive}>check</button>
+      
+//     </div>
+//   )
+// }
+import React, { useState } from 'react'
+
+export default function Example() {
+    const [isActive,setActive]=useState('')
+    function handleActive(){
+        setActive(!isActive)
+    }
+  return (
+    <div>
+        <h1>{isActive}</h1>
+        <input type="checkbox" checked={isActive} onChange={setActive}/>
+        <button onClick={handleActive}>ok</button>
+      
+    </div>
+  )
+}
 
 
 

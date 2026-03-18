@@ -83,3 +83,24 @@
 // }
 
 // export default example1
+
+
+
+//child to parent
+// import React, { useState } from 'react'
+// import Child from './Child'
+
+// export default function Example1() {
+//     const [findData,SetfindData]=useState('')
+//     function handleData(data){
+//         SetfindData(data)
+//     }
+//   return (
+//     <div>
+//         <h1>parent Component</h1>
+//         <p>recieved data:{findData}</p>
+//         <Child sendData={handleData}/>
+      
+//     </div>
+//   )
+// }

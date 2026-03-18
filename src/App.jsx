@@ -2,7 +2,6 @@
 // // import Example from './Hooks/UseState/Example'
 
 
-
 // // export default function App() {
 // //     const [text,setText]=useState('')
 // //     function handleText(e){
@@ -1544,14 +1543,220 @@
 
 /////////////////////////////////////////////////
 
-import React from 'react'
-import Toggle from './Hooks/CustomHook/Toggle/Toggle'
+// import React from 'react'
+// import Theme from './ThemeContext/Theme'
 
+
+// export default function App() {
+//   return (
+//     <div>
+//     <Theme/> 
+//     </div>
+//   )
+// }
+
+///////////////////////////////////////////////////////
+
+
+// import React from 'react'
+// import Parent from './Communication/ParentToChild/Parent'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <Parent/>  
+//     </div>
+//   )
+// }
+
+
+///////////////////////////////////////////////////////////////////////////
+
+// import React from 'react'
+// import Parent from './Communication/ChildToParent/Parent'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <Parent/>
+      
+//     </div>
+//   )
+// }
+
+///////////////////////////////////////////////
+
+// import React from 'react'
+// import ToggleProvider from './Hooks/UseContext/Toggle/ToggleContext'
+// import Toggle from './Hooks/UseContext/Toggle/Toggle'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ToggleProvider>
+//         <Toggle/>
+//       </ToggleProvider>
+//     </div>
+//   )
+// }
+
+// import React from 'react'
+// import Parent from './FullDomainHook/StateFull/FormSubmission/Parent'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <Parent/>
+      
+//     </div>
+//   )
+// }
+////////////////////////////////////////////////////////////////////////////////////////////////////
+// import React, { Suspense } from 'react'
+// const LazyState=React.lazy(()=>import('./Review/Statel'))
+
+// export default function App() {
+//   return (
+//     <div>
+//       <h1>this is parentComponent</h1>
+//     <Suspense fallback={<p>loading...</p>}>
+//     <LazyState/>
+//     </Suspense> 
+//     </div>
+//   )
+// }
+
+
+
+
+// import React, { Suspense, useState } from 'react'
+// import Statel from './Review/Statel'
+// import Child from './Review/Child'
+// const LazyOne=React.lazy(()=>import('./Review/Statel'))
+// const LazyTwo=React.lazy(()=>import('./Review/Child'))
+
+// export default function App() {
+//   const [comp,setComp]=useState('Statel')
+//   return (
+//     <div>
+//       {
+//         comp==='Statel' && 
+//         <Suspense fallback={<p>loading...........</p>}>
+//         <LazyOne/>
+//         </Suspense>
+//       }
+//       {
+//         comp==='Child' &&
+//         <Suspense fallback={<p>loading child............</p>}>
+//           <LazyTwo/>
+//         </Suspense>
+//       }
+
+//       <button onClick={()=>setComp((prev)=>prev=='Statel'?'Child':'Statel')}>ok</button>
+      
+//     </div>
+//   )
+// }
+
+
+
+// import React from 'react'
+// import StopWatch from './Hooks/UseEffect/StopWatch'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <StopWatch/> 
+//     </div>
+//   )
+// }
+
+
+// import React from 'react'
+
+// import ThemeProvider from './ThemeContext/ThemeConetxt'
+// import Theme from './ThemeContext/Theme'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ThemeProvider>
+//         <Theme/>
+//       </ThemeProvider>
+//     </div>
+//   )
+// }
+// import React from 'react'
+// import ThemeProvider from './ThemeContext/ThemeConetxt'
+// import Theme from './ThemeContext/Theme'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ThemeProvider>
+//         <Theme/>
+//       </ThemeProvider>
+      
+//     </div>
+//   )
+// }
+
+
+// import React from 'react'
+// import Parent from './Examples/Parent'
+
+
+// export default function App() {
+//   return (
+//     <div>
+//       <Parent/>
+    
+//     </div>
+//   )
+// }
+// import Dashboard from "./Examples/HOC/Dashnboard"
+// import WithAuth from "./Examples/HOC/WithAuth"
+// const ProtectedDashboard=WithAuth(Dashboard)
+// import React from 'react'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ProtectedDashboard/>
+      
+//     </div>
+//   )
+// }
+
+///////////////////////////////////////////////////////////////////////////////////
+// import React from 'react'
+// import ParentProvider from './SIB_COM/Parent'
+// import ChildA from './SIB_COM/ChildA'
+// import ChildB from './SIB_COM/ChildB'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ParentProvider>
+//         <ChildA/>
+//         <ChildB/>
+//       </ParentProvider>
+      
+//     </div>
+//   )
+// }
+
+
+import React from 'react'
+import ThemeProvider from './ThemeContext/ThemeConetxt'
+import Theme from './ThemeContext/Theme'
 
 export default function App() {
   return (
     <div>
-      <Toggle/>
+      <ThemeProvider>
+        <Theme/>
+      </ThemeProvider>
       
     </div>
   )
