@@ -128,3 +128,100 @@
 //   )
 // }
 
+
+/////////////////////////////////////PRACTICING FROM THE START//////////////////////////////////////////////////////////////////
+// import React, { useState } from 'react'
+
+// export default function Child({send}) {
+//     const [inputing,setInputing]=useState('')
+//   return (
+//     <div>
+//       <input type="text" onChange={(e)=>setInputing(e.target.value)} />
+//        <button onClick={()=>send(inputing)}>ok</button>
+//     </div>
+//   )
+// }
+//********************************************************************************************************* */
+// import React from 'react'
+
+// export default function Child({send}) {
+//   return (
+//     <div>
+//         <button onClick={send}>inc</button>
+      
+//     </div>
+//   )
+// }
+/////////////////////////////////////////////////////////////////////
+// import React from 'react'
+
+// export default function Child({send,currentStatus}) {
+//     function handleClick(){
+//         send(!currentStatus)
+//     }
+
+//   return (
+//     <div>
+//         <button onClick={handleClick}>{currentStatus?'TURN OFF':'TURN ON'}</button>
+      
+//     </div>
+//   )
+// }
+////////////////////////
+// import React, { useState } from 'react'
+
+// export default function Child({send}) {
+//     const [text,setText]=useState('')
+//     function handleText(e){
+//         setText(e.target.value)
+//     }
+
+//     function addItems(){
+//         send(text)
+//         setText('')
+//     }
+//   return (
+//     <div>
+//         <input type="text" name="" value={text} onChange={handleText} placeholder='add an item' />
+//         <button onClick={addItems}>add</button>
+      
+//     </div>
+//   )
+// }
+//eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+// import React from 'react'
+
+// export default function Child({item,index,onDelete}) {
+//   return (
+//     <div>
+//         <span>{item}</span>
+//         <button onClick={()=>onDelete(index)}>delete</button>
+      
+//     </div>
+//   )
+// }
+//////////////////////////////////////////////////////////
+import React, { useState } from 'react'
+
+export default function Child({send}) {
+    const [form ,setForm]=useState({
+        name:'',
+        email:''
+    })
+    
+    function handlesubmit(e){
+        send(form)
+        setForm({name:'',email:''})
+    }
+                        
+
+  return (
+   <form onSubmit={send}>
+    <input type="text" value={form.name} onChange={(e)=>setName(e.target.name)} placeholder='enter name' />
+    <input type="email" value={form.email} onChange={(e)=>setEmail(e.target.email)} placeholder='enter email'/>
+
+   </form>
+  )
+}
+
+////////////////////////////////////////////

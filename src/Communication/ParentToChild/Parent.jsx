@@ -199,3 +199,20 @@
 // }
 
 ///////////////////////////////////////////////////////////////////////////
+
+
+//render  props
+import React, { useState } from 'react'
+
+export default function Parent({render}) {
+    const [pos,setPos]=useState({x:0,y:0})
+
+    function hanldeMove(e){
+        setPos({x:e.clientX,y:e.clienty})
+    }
+  return (
+    <div onMouseMove={hanldeMove}>
+        {render(pos)} 
+    </div>
+  )
+}

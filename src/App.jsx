@@ -1,5 +1,10 @@
-// // import React, { useState } from 'react'
-// // import Example from './Hooks/UseState/Example'
+// // // import React, { useState } from 'react'
+// // // import Example from './Hooks/UseState/Example'
+
+// import Button from "./HOC/Button";
+// import Hello from "./HOC/Hello";
+// import UserCard from "./HOC/UserCard";
+// import WithBorder from "./HOC/WithBorder";
 
 
 // // export default function App() {
@@ -1747,17 +1752,107 @@
 // }
 
 
+// import React from 'react'
+// import Parent from './Communication/ChildToParent/Parent'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <Parent
+//       render={(pos)=><h1>{pos.x},{pos.y}</h1>}
+//       />
+
+//     </div>
+//   )
+// }
+
+
+
+// import React from 'react'
+// import ParentUseCallback from './Hooks/UseCallback/newFile/ParentUseCallback'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <ParentUseCallback/>
+      
+//     </div>
+//   )
+// }
+
+/////////////////////////////////////////
+//wrap component
+// import React from 'react'
+
+// const HelloWithBoarder=WithBorder(Hello)
+// const userCardWithBorder=WithBorder(UserCard)
+// const buttonWithBorder=WithBorder(Button)
+
+// export default function App() {
+//   return (
+//     <div>
+//       <HelloWithBoarder name='ashika'/>
+//       <userCardWithBorder user={{name:'john',age:25}}/>
+//       <buttonWithBorder text='click me'/>
+      
+//     </div>
+//   )
+// }
+
+// import React from 'react'
+// import ThemeProvider  from "./ThemeContext/ThemeConetxt";
+// import Theme from "./ThemeContext/Theme";
+
+// export default function App() {
+//   return (
+//     <div>
+//      <ThemeProvider>
+//        <Theme/>
+//      </ThemeProvider>
+//     </div>
+//   )
+// }
+// import React from 'react'
+// import ParentProvider, { ParentContex } from './ReviewSIB/Parent'
+// import SibA from './ReviewSIB/SibA'
+// import Sibb from './ReviewSIB/Sibb'
+
+// export default function App() {
+//   return (
+//     <div>
+//      <ParentProvider>
+//       <SibA/>
+//       <Sibb/>
+//      </ParentProvider>
+      
+//     </div>
+//   )
+// }
+
+// import React from 'react'
+// import Parent from './ChildToParentRed/Parent'
+// import Child from './ChildToParentRed/Child'
+
+// export default function App() {
+//   return (
+//     <div>
+//       <h1>Redux data flow</h1>
+//       <Parent/>
+//       <Child/>
+      
+//     </div>
+//   )
+// }
 import React from 'react'
-import ThemeProvider from './ThemeContext/ThemeConetxt'
-import Theme from './ThemeContext/Theme'
+import Provider from './Hooks/ReviewContext/Provider'
+import Button from './Hooks/ReviewContext/Button'
+import Checkbox from './Hooks/ReviewContext/Checkbox'
 
 export default function App() {
   return (
-    <div>
-      <ThemeProvider>
-        <Theme/>
-      </ThemeProvider>
-      
-    </div>
+    <Provider>
+      <Button/>
+      <Checkbox/>
+    </Provider>
   )
 }

@@ -317,40 +317,28 @@
 
 
 
+
 /////////////////////////////////////////////////////////////////////////////////
+
+
+
 
 // import React, { useState } from 'react'
 
 // export default function Example() {
-//     const [isActive,setIsActive]=useState('')
-//     function handleSetActive(){
-//         setIsActive(!isActive)
+//     const [isActive,setActive]=useState('')
+//     function handleActive(){
+//         setActive(!isActive)
 //     }
 //   return (
 //     <div>
 //         <h1>{isActive}</h1>
-//         <input type="checkbox" checked={isActive} onChange={setIsActive} />
-//         <button onClick={handleSetActive}>check</button>
+//         <input type="checkbox" checked={isActive} onChange={setActive}/>
+//         <button onClick={handleActive}>ok</button>
       
 //     </div>
 //   )
 // }
-import React, { useState } from 'react'
-
-export default function Example() {
-    const [isActive,setActive]=useState('')
-    function handleActive(){
-        setActive(!isActive)
-    }
-  return (
-    <div>
-        <h1>{isActive}</h1>
-        <input type="checkbox" checked={isActive} onChange={setActive}/>
-        <button onClick={handleActive}>ok</button>
-      
-    </div>
-  )
-}
 
 
 
