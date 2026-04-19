@@ -5,7 +5,7 @@
 //     const {toggle,setToggle}=useContext(dataContext)
 //   return (
 //     <div>
-//         <input type="checkbox" checked={toggle} onChange={setToggle}/>
+        <input type="checkbox" checked={toggle} onChange={setToggle}/>
 //     </div>
 //   )
 // }

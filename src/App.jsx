@@ -1843,16 +1843,57 @@
 //     </div>
 //   )
 // }
+// import React from 'react'
+// import Provider from './Hooks/ReviewContext/Provider'
+// import Button from './Hooks/ReviewContext/Button'
+// import Checkbox from './Hooks/ReviewContext/Checkbox'
+
+// export default function App() {
+//   return (
+//     <Provider>
+//       <Button/>
+//       <Checkbox/>
+//     </Provider>
+//   )
+// }
+
+// import React from 'react'
+// import {BrowserRouter,Routes,Route} from 'react-router-dom'
+// import Home from '../../Home'
+// import About from '../../About'
+// import NotFound from '../../NotFound'
+
+// export default function App() {
+//   return (
+//     <BrowserRouter>
+//     <Routes>
+//       <Route path='/' element={<Home/>}/>
+//       <Route path='/about' element={<About/>}/>
+//       <Route path='*' element={<NotFound/>}/>
+//     </Routes>
+//     </BrowserRouter>
+    
+//   )
+// }
+
+//////////////////////////////////
+
+
+
 import React from 'react'
-import Provider from './Hooks/ReviewContext/Provider'
-import Button from './Hooks/ReviewContext/Button'
-import Checkbox from './Hooks/ReviewContext/Checkbox'
+import Example from './MaxLimit/Example'
 
 export default function App() {
   return (
-    <Provider>
-      <Button/>
-      <Checkbox/>
-    </Provider>
+    <div>
+        <Example/>
+    </div>
   )
 }
+
+
+
+
+
+
+
